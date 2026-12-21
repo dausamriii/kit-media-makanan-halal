@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kit Media Pendidikan Islam | Makanan Halal Lagi Baik</title>
+<style>
+:root{--green:#174a78;--mint:#fff7d6;--gold:#f4c542;--ink:#172b45;--muted:#64748b;--blue:#174a78;--pale:#eef5ff}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(180deg,#f4f8ff 0%,#fffdf4 100%);color:var(--ink);line-height:1.65}
+header{background:linear-gradient(125deg,#123b68 0%,#1769a6 62%,#f0c341 150%);color:white;padding:42px 18px;text-align:center;border-bottom:6px solid #f4c542;position:relative;overflow:hidden}
+header h1{margin:0 0 8px;font-size:clamp(27px,4vw,40px);letter-spacing:.2px;text-shadow:0 2px 8px #082b4b55}header p{margin:0;color:#f5f8ff}header:after{content:'✦';position:absolute;right:8%;top:10px;font-size:42px;color:#ffdf70;opacity:.8}
+main{max-width:980px;margin:24px auto;padding:0 16px}
+.card{background:white;border-radius:18px;padding:24px;margin:18px 0;box-shadow:0 8px 26px #173b6412;border:1px solid #dce8f5;border-top:4px solid #f4c542}
+h2{color:#174a78;margin-top:0}.muted{color:var(--muted)}
+input,select,button{font:inherit}input,select{width:100%;padding:13px;border:1px solid #c8d8ea;border-radius:10px;margin:6px 0 14px;background:#fbfdff;color:#172b45}input:focus,select:focus{outline:3px solid #f4c54266;border-color:#1769a6}
+button{border:0;border-radius:10px;padding:12px 18px;background:#174a78;color:white;cursor:pointer;font-weight:700;box-shadow:0 3px 8px #174a7822;transition:transform .15s,filter .15s}button:active{transform:translateY(1px)}
+button:hover{filter:brightness(1.08)}button.secondary{background:#fff3bf;color:#174a78}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}nav button{background:#e7f0fb;color:#174a78;border:1px solid #d4e2f2;box-shadow:none}nav button.active{background:#174a78;color:white;border-color:#174a78}
+.panel{display:none}.panel.active{display:block}.notice{padding:14px;border-radius:11px;background:#fff6cf;border:1px solid #f2df91;margin:12px 0}
+.question{padding:17px;border:1px solid #dce7f3;border-left:4px solid #f0c341;border-radius:13px;margin:15px 0;background:#fcfdff}
+.question label{display:block;padding:5px 0;cursor:pointer}.question input{width:auto;margin:0 8px 0 0}
+.tag{display:inline-block;background:#fff0ad;color:#654d00;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:bold;border:1px solid #f0d56a}
+footer{text-align:center;color:var(--muted);padding:30px;background:#eaf2fb;border-top:1px solid #d9e5f2;margin-top:35px}
+#app{display:none}.score{font-size:28px;font-weight:bold;color:#174a78}
+@media(max-width:600px){.card{padding:17px}nav button{flex:1}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Makanan Halal Lagi Baik</h1>
+  <p>Kit Media Interaktif Pendidikan Islam · Tingkatan 1 · Bidang Al-Quran</p>
+</header>
+<main>
+<section class="card" id="register">
+  <h2>Selamat Datang</h2>
+  <p>Masukkan maklumat murid sebelum memulakan pembelajaran.</p>
+  <label for="nama">Nama murid</label><input id="nama" autocomplete="name" placeholder="Masukkan nama penuh">
+  <label for="kelas">Kelas</label><input id="kelas" placeholder="Contoh: 1 Bestari">
+  <button id="mula">Mula Pembelajaran</button>
+  <p id="regMsg" class="muted" role="status"></p>
+</section>
+
+<div id="app">
+  <div class="notice">Murid: <strong id="muridNama"></strong> · Kelas: <strong id="muridKelas"></strong></div>
+  <nav aria-label="Menu pembelajaran">
+    <button class="active" data-tab="nota">Nota</button>
+    <button data-tab="aktiviti">Aktiviti</button>
+    <button data-tab="kuiz">Kuiz</button>
+  </nav>
+
+  <section class="card panel active" id="nota">
+    <h2>Nota Pembelajaran</h2>
+    <h3>1. Maksud makanan halal lagi baik</h3>
+    <p>Makanan halal ialah makanan yang dibenarkan oleh syarak untuk dimakan. Makanan yang baik (tayyib) pula bersih, berkhasiat, selamat dan tidak memudaratkan kesihatan.</p>
+    <h3>2. Dalil al-Quran</h3>
+    <div class="notice" dir="rtl" style="font-size:24px;text-align:center">يَا أَيُّهَا النَّاسُ كُلُوا مِمَّا فِي الْأَرْضِ حَلَالًا طَيِّبًا</div>
+    <p><strong>Maksudnya:</strong> “Wahai sekalian manusia! Makanlah daripada apa yang ada di bumi yang halal lagi baik.” (Surah al-Baqarah, 2:168)</p>
+    <h3>3. Ciri-ciri makanan halal lagi baik</h3>
+    <ul>
+      <li>Bahan dan sumbernya dibenarkan oleh syarak.</li>
+      <li>Bersih serta tidak najis.</li>
+      <li>Tidak memudaratkan tubuh badan.</li>
+      <li>Disediakan dan disimpan dengan cara yang bersih.</li>
+      <li>Diambil secara sederhana dan tidak membazir.</li>
+    </ul>
+    <h3>4. Kepentingan memilih makanan halal lagi baik</h3>
+    <ul>
+      <li>Menjaga kesihatan dan keselamatan diri.</li>
+      <li>Melaksanakan perintah Allah SWT.</li>
+      <li>Membantu membentuk akhlak dan kehidupan yang baik.</li>
+      <li>Mengelakkan perkara syubhah dan haram.</li>
+    </ul>
+  </section>
+
+  <section class="card panel" id="aktiviti">
+    <h2>Aktiviti Pembelajaran</h2>
+    <div class="question">
+      <span class="tag">Aktiviti 1 · Kenal pasti</span>
+      <p><strong>Arahan:</strong> Pilih ciri yang menunjukkan makanan itu halal lagi baik.</p>
+      <label><input type="checkbox" class="ciri" value="1"> Bahan makanan daripada sumber yang halal.</label>
+      <label><input type="checkbox" class="ciri" value="0"> Makanan tercemar tetapi rasanya sedap.</label>
+      <label><input type="checkbox" class="ciri" value="1"> Makanan bersih dan tidak memudaratkan.</label>
+      <label><input type="checkbox" class="ciri" value="0"> Mengambil makanan secara berlebihan.</label>
+      <button id="semakAktiviti">Semak Aktiviti</button>
+      <p id="aktivitiMsg" role="status"></p>
+    </div>
+    <div class="question">
+      <span class="tag">Aktiviti 2 · Situasi harian</span>
+      <p>Ali membeli makanan di gerai. Dia mendapati makanan itu tidak ditutup dan dihinggapi lalat. Apakah tindakan yang wajar?</p>
+      <select id="situasi">
+        <option value="">Pilih jawapan</option>
+        <option value="a">Membelinya kerana harganya murah.</option>
+        <option value="b">Memilih makanan lain yang bersih dan selamat.</option>
+        <option value="c">Membelinya dengan segera.</option>
+      </select>
+      <button id="semakSituasi">Semak Jawapan</button>
+      <p id="situasiMsg" role="status"></p>
+    </div>
+  </section>
+
+  <section class="card panel" id="kuiz">
+    <h2>Kuiz Pengukuhan</h2>
+    <p>Jawab semua 20 soalan. Soalan 16 hingga 20 menguji kemahiran berfikir aras tinggi (TP4).</p>
+    <form id="quizForm"><div id="questions"></div><button type="submit">Hantar Jawapan</button></form>
+    <div id="result" class="notice" style="display:none" aria-live="polite"></div>
+  </section>
+</div>
+</main>
+<footer>Kit Media Pendidikan Islam · Makanan Halal Lagi Baik</footer>
+<script>
+// Masukkan URL Web App Apps Script yang berakhir dengan /exec selepas deployment.
+const APPS_SCRIPT_URL = "MASUKKAN_URL_WEB_APP_APPS_SCRIPT_DI_SINI";
+
+const questions = [
+["Apakah maksud halal? ",["Dibenarkan oleh syarak","Tidak disukai manusia","Mahal harganya"],0],
+["Apakah maksud tayyib? ",["Banyak kuantitinya","Baik, bersih dan bermanfaat","Berwarna menarik"],1],
+["Surah apakah yang menyebut seruan makan makanan halal lagi baik dalam ayat 168? ",["Ali 'Imran","Al-Maidah","Al-Baqarah"],2],
+["Apakah nombor ayat tersebut? ",["168","186","108"],0],
+["Antara berikut, yang manakah ciri makanan halal? ",["Mengandungi bahan haram","Sumbernya dibenarkan syarak","Tidak diketahui kandungannya"],1],
+["Mengapakah kebersihan makanan penting? ",["Supaya kelihatan mahal","Supaya cepat habis","Untuk menjaga kesihatan"],2],
+["Apakah contoh makanan yang tidak baik (tidak tayyib)? ",["Makanan tercemar","Buah yang dibasuh","Air bersih"],0],
+["Bagaimanakah cara mengelakkan pembaziran makanan? ",["Mengambil sebanyak mungkin","Mengambil mengikut keperluan","Membuang lebihan makanan"],1],
+["Apakah tindakan apabila ragu-ragu tentang status makanan? ",["Terus memakannya","Mengabaikan keraguan","Menyemak status dan mendapatkan maklumat sahih"],2],
+["Siapakah yang perlu memastikan makanan disediakan secara bersih? ",["Pengendali makanan","Pelanggan sahaja","Pengiklan sahaja"],0],
+["Makanan yang halal tetapi tercemar adalah…",["Tetap baik dimakan","Tidak memenuhi ciri tayyib dan perlu dielakkan","Mesti dimakan"],1],
+["Apakah kesan memilih makanan berkhasiat? ",["Menyebabkan pembaziran","Menggalakkan sikap boros","Membantu menjaga kesihatan"],2],
+["Apakah sikap yang dituntut ketika makan? ",["Bersederhana","Berlebihan","Membazir"],0],
+["Mengapakah umat Islam perlu mematuhi perintah dalam Surah al-Baqarah 2:168? ",["Untuk mengikut trend","Sebagai ketaatan kepada Allah SWT","Untuk menunjuk-nunjuk"],1],
+["Apakah tindakan terbaik sebelum membeli makanan berbungkus? ",["Memilih bungkusan paling cantik","Mengabaikan label","Menyemak bahan, tarikh dan status halal"],2],
+["TP4 · Kamu terlihat rakan memilih makanan yang bersih tetapi mengandungi bahan yang tidak halal. Apakah penilaian yang tepat? ",["Makanan itu tetap boleh dimakan kerana bersih","Makanan itu tidak halal walaupun kelihatan bersih","Semua makanan bersih semestinya halal"],1],
+["TP4 · Sebuah kantin mempunyai sijil halal tetapi kawasan penyediaannya kotor. Apakah kesimpulan terbaik? ",["Kebersihan tetap perlu dijaga kerana halal dan tayyib saling melengkapi","Sijil halal bermaksud kebersihan tidak penting","Murid tidak perlu mengambil tahu"],0],
+["TP4 · Kamu diberi dua pilihan: makanan A halal tetapi sudah rosak, makanan B halal, segar dan bersih. Pilihan manakah lebih menepati tuntutan halal lagi baik? ",["Makanan A kerana murah","Kedua-duanya sama","Makanan B kerana bersih dan selamat"],2],
+["TP4 · Rakan membuang makanan yang masih elok selepas mengambil terlalu banyak. Apakah nasihat paling sesuai? ",["Teruskan kerana makanan itu murah","Ambil mengikut keperluan dan elakkan pembaziran","Minta lebih banyak makanan"],1],
+["TP4 · Kamu tidak pasti kandungan sesuatu makanan. Apakah langkah yang menunjukkan amalan bertanggungjawab? ",["Menyemak label dan mendapatkan pengesahan yang boleh dipercayai","Makan tanpa bertanya","Mengikut pilihan rakan sahaja"],0]
+];
+
+const $ = id => document.getElementById(id);
+let murid = null;
+
+$("mula").addEventListener("click", () => {
+  const nama = $("nama").value.trim(), kelas = $("kelas").value.trim();
+  if (!nama || !kelas) { $("regMsg").textContent = "Sila lengkapkan nama dan kelas."; return; }
+  murid = {id: "M" + Date.now(), nama, kelas};
+  $("muridNama").textContent = nama; $("muridKelas").textContent = kelas;
+  $("register").style.display = "none"; $("app").style.display = "block";
+});
+
+document.querySelectorAll("nav button").forEach(btn => btn.addEventListener("click", () => {
+  document.querySelectorAll("nav button").forEach(b => b.classList.toggle("active", b === btn));
+  document.querySelectorAll(".panel").forEach(p => p.classList.toggle("active", p.id === btn.dataset.tab));
+}));
+
+$("semakAktiviti").addEventListener("click", () => {
+  const selected = [...document.querySelectorAll(".ciri:checked")].map(x => x.value);
+  const correct = selected.length === 2 && selected.every(x => x === "1");
+  $("aktivitiMsg").textContent = correct ? "Tahniah! Semua pilihan tepat." : "Cuba lagi. Pilih hanya ciri makanan halal lagi baik.";
+});
+$("semakSituasi").addEventListener("click", () => {
+  $("situasiMsg").textContent = $("situasi").value === "b" ? "Betul. Pilih makanan yang bersih dan selamat." : "Belum tepat. Fikirkan aspek kebersihan dan keselamatan makanan.";
+});
+
+function renderQuestions() {
+  $("questions").innerHTML = questions.map((q,i) => `
+    <div class="question">
+      <strong>${i+1}. ${q[0]}</strong>${i>=15?'<br><span class="tag">TP4 · Menganalisis</span>':''}
+      ${q[1].map((a,j)=>`<label><input type="radio" name="q${i}" value="${j}" required> ${String.fromCharCode(65+j)}. ${a}</label>`).join("")}
+    </div>`).join("");
+}
+renderQuestions();
+
+$("quizForm").addEventListener("submit", async (event) => {
+  event.preventDefault();
+  if (!murid) return;
+  let score = 0, tp4 = 0;
+  questions.forEach((q,i) => {
+    const picked = document.querySelector(`input[name="q${i}"]:checked`);
+    if (picked && Number(picked.value) === q[2]) { score++; if (i >= 15) tp4++; }
+  });
+  const result = $("result");
+  result.style.display = "block";
+  result.innerHTML = `<div class="score">${score} / 20</div><p>Jawapan betul bagi 5 soalan TP4: <strong>${tp4} / 5</strong></p><p>${score>=16?"Tahniah, pencapaian sangat baik!":score>=10?"Usaha yang baik. Teruskan ulang kaji.":"Teruskan belajar dan cuba lagi."}</p><p id="saveStatus">Sedang menghantar keputusan...</p>`;
+  await saveScore({action:"score", id:murid.id, nama:murid.nama, kelas:murid.kelas, markah:score, jumlah:20, tp4, catatan:"Kuiz objektif 20 soalan; 5 soalan terakhir TP4"});
+});
+
+
+async function saveScore(payload) {
+  const status = $("saveStatus");
+  if (!APPS_SCRIPT_URL.startsWith("https://script.google.com/macros/s/") || !APPS_SCRIPT_URL.endsWith("/exec")) {
+    status.textContent = "Keputusan dipaparkan tetapi belum disimpan. Masukkan URL Web App Apps Script dalam kod index.html.";
+    return;
+  }
+  try {
+    await fetch(APPS_SCRIPT_URL, {
+      method: "POST",
+      mode: "no-cors",
+      headers: {"Content-Type":"text/plain;charset=utf-8"},
+      body: JSON.stringify(payload)
+    });
+    status.textContent = "Permintaan simpan telah dihantar. Semak Google Sheets selepas beberapa saat.";
+  } catch (error) {
+    status.textContent = "Tidak berjaya menghantar data. Semak sambungan internet dan URL Apps Script.";
+  }
+}
+</script>
+</body>
+</html>
